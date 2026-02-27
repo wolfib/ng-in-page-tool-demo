@@ -1,20 +1,8 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import {Injectable, inject, InjectionToken} from '@angular/core';
-
-@Injectable()
-export class BasicDataStore {
-  private data: string[] = [];
-  addData(item: string): void {
-    this.data.push(item);
-  }
-  getData(): string[] {
-    return [...this.data];
-  }
-}
-
-export const STORE_1_TOKEN = new InjectionToken<BasicDataStore>('BasicDataStore1');
-export const STORE_2_TOKEN = new InjectionToken<BasicDataStore>('BasicDataStore2');
+import { inject } from '@angular/core';
+import { Card } from './card/card';
+import { BasicDataStore, STORE_1_TOKEN, STORE_2_TOKEN } from './basic-data-store';
 
 @Component({
   selector: 'app-root',
@@ -22,7 +10,7 @@ export const STORE_2_TOKEN = new InjectionToken<BasicDataStore>('BasicDataStore2
     { provide: STORE_1_TOKEN, useClass: BasicDataStore },
     { provide: STORE_2_TOKEN, useClass: BasicDataStore }
   ],
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, Card],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
