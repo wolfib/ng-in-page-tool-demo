@@ -13,7 +13,7 @@
   "dependencies": {
     "@angular/common": "^21.2.0-next.0",
     "@angular/compiler": "^21.2.0-next.0",
-    "@angular/core": "^21.2.0-next.0",
+    "@angular/core": "file:../../../../.cache/bazel/_bazel_wolfi/3e83c083e747eca13d5c3a194b1656c2/execroot/_main/bazel-out/k8-fastbuild/bin/packages/core/npm_package",
     "@angular/forms": "^21.2.0-next.0",
     "@angular/platform-browser": "^21.2.0-next.0",
     "@angular/router": "^21.2.0-next.0",
